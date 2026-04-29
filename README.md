@@ -9,8 +9,6 @@ The complete Backblaze Drive Stats dataset is freely available and can be obtain
 - **From the SNIA IOTTA repository**  
   Access the Backblaze Reliability traces here: [https://iotta.snia.org/traces/reliability/36647](https://iotta.snia.org/traces/reliability/36647) [8†L2-L24].
 
-- **Using the direct B2 bucket**  
-  Data are published quarterly as zip files containing daily CSV snapshots at [https://f001.backblazeb2.com/file/Backblaze-Hard-Drive-Data/](https://f001.backblazeb2.com/file/Backblaze-Hard-Drive-Data/). For detailed download instructions, see [9†L13-L28].
 
 > **Important**: This research used data from the `Test GroupX` subdirectories within the Backblaze dataset. The `/backblaze/drive_data` archive must be extracted and organized accordingly to replicate our experiments.
 
